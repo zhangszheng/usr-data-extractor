@@ -1,0 +1,21 @@
+{
+  "name": "data-extractor",
+  "version": "1.0.0",
+  "description": "有人数据可视化平台数据提取脚本",
+  "main": "extractor.js",
+  "scripts": {
+    "start": "node extractor.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "data",
+    "extractor",
+    "usr-cloud"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "axios": "^1.6.2"
+  }
+}
